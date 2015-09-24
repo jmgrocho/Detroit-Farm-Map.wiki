@@ -6,3 +6,5 @@ Farms were identified through a Google web search.  Google Earth Pro was used to
 The "Description" categorizes each site into one of three farm types - Buildings (e.g. greenhouses), Beds (e.g. raised wooden vegetable beds), or open ground (e.g. gardens, orchards).  When possible, the most recent Google Earth imagery was used to determine the number of raised beds, which is listed in the description.  The address lists either the official address given by the farm's website or the address given by Google Earth when viewing the site in Street View.  
 
 The code for displaying the map was obtained from [wanderer](https://github.com/wanderer/Detroit-Farm-Map) on GitHub, who created a similar project in October 2014. 
+
+Sources for data coming soon.
